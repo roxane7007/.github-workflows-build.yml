@@ -42,7 +42,7 @@ jobs:
           FLET_ANDROID_SIGNING_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           FLET_ANDROID_SIGNING_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
-          flet build apk --project my_todo_app --org org.flet --product "マイToDoリスト"
+          flet build apk --yes --project my_todo_app --org org.flet --product "マイToDoリスト"
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
